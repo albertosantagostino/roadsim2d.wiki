@@ -1,2 +1,3 @@
 > "Eh sì, i muri dovrebbero essere fermi..."
-   _ Vincenzo Comito, 2018_
+
+_Vincenzo Comito, 2018_
